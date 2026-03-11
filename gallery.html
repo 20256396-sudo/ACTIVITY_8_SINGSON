@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Singson Creatives - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="header">
+    <div class="brand">
+        <img src="Logo.png" alt="Logo" class="logo" />
+        <h1>SINGSON CREATIVES</h1>
+    </div>
+</header>
+
+<nav class="nav">
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="gallery.html"class="active">GALLERY</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<main class="container">
+    <section class="hero">
+        <h2>Creative Portfolio</h2>
+        <p class="tagline">
+            A curated look at my VFX work, films, and collaborations
+        </p>
+
+        <div class="portfolio-grid">
+            <div class="project">
+                <img src="p1.png" alt="Project 01" class="lightbox-img">
+                <p>University of the Cordilleras TVL Ad</p>
+            </div>
+        
+            <div class="project">
+                <img src="p2.png" alt="Project 02" class="lightbox-img">
+                <p>SM Baguio Skyranch VFX Collab</p>
+            </div>
+        
+            <div class="project">
+                <img src="p3.png" alt="Project 03" class="lightbox-img">
+                <p>Astral Projection VFX</p>
+            </div>
+        
+            <div class="project">
+                <img src="p4.png" alt="Project 04" class="lightbox-img">
+                <p>Flying Whales 3D</p>
+            </div>
+        
+            <div class="project">
+                <img src="p5.png" alt="Project 05" class="lightbox-img">
+                <p>Baguio X Fantasy VFX</p>
+            </div>
+        
+            <div class="project">
+                <img src="p6.png" alt="Project 06" class="lightbox-img">
+                <p>Reach Out To Me Short Film</p>
+            </div>
+        
+            <div class="project">
+                <img src="p7.png" alt="Project 07" class="lightbox-img">
+                <p>Snow VFX</p>
+            </div>
+        
+            <div class="project">
+                <img src="p8.png" alt="Project 08" class="lightbox-img">
+                <p>Anchor Wheel Video Competition</p>
+            </div>
+        
+            <div class="project">
+                <img src="p9.png" alt="Project 09" class="lightbox-img">
+                <p>Dr. Strange Fan Film</p>
+            </div>
+        
+            <div class="project">
+                <img src="p10.png" alt="Project 10" class="lightbox-img">
+                <p>Essen Meadow Soap Ad</p>
+            </div>
+        
+            <div class="project">
+                <img src="p11.png" alt="Project 11" class="lightbox-img">
+                <p>Leafo – Mixed Media Audio Visualizer</p>
+            </div>
+        
+            <div class="project">
+                <img src="p12.png" alt="Project 12" class="lightbox-img">
+                <p>Stranger Things VFX</p>
+            </div>
+        </div>
+
+        <div class="lightbox" id="lightbox">
+            <img src="" alt="Expanded artwork">
+        </div>
+    </section>
+</main>
+
+<footer>
+    © 2026 SINGSON CREATIVES | All Rights Reserved
+</footer>
+
+<script>
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = lightbox.querySelector("img");
+
+    document.querySelectorAll(".lightbox-img").forEach(img => {
+        img.addEventListener("click", () => {
+            lightboxImg.src = img.src;
+            lightbox.style.display = "flex";
+        });
+    });
+
+    lightbox.addEventListener("click", () => {
+        lightbox.style.display = "none";
+    });
+</script>
+
+</body>
+</html>
